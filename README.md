@@ -62,8 +62,4 @@ The project is built in Python with a complete GUI, making it accessible without
 - ✅ Modular architecture — each component works independently
 - ✅ No coding required to use — everything runs through the interface
 
----
 
-## 🎥 Demo
-
-[▶ Watch Demo](https://youtube.com/your-video-link)
